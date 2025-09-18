@@ -1,0 +1,114 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+.page {
+  --bg-color: #f0f0f0;
+  min-height: 100vh;
+  background: var(--bg-color);
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+
+#toggle-dark:checked + .page {
+  --bg-color: #121212;
+  background: var(--bg-color);
+}
+
+
+#toggle-dark {
+  display: none;
+}
+
+.toggle-btn {
+  display: inline-block;
+  margin-bottom: 1rem;
+  background: #ddd;
+  color: #000;
+  border: 2px solid #0077ff;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  user-select: none;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  justify-content: center;
+  gap: 1rem;
+}
+
+
+.card {
+  width: 350px;
+  height: 250px;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+
+.card:hover {
+  transform: translateY(-5px) rotate(1deg);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.25);
+}
+
+
+.card:nth-child(1) {
+  background: #ffdddd;
+  color: #900;
+}
+.card:nth-child(1) h2 {
+  font-size: 1.8rem;
+}
+.card:nth-child(1) p {
+  font-size: 1rem;
+}
+
+
+.card:nth-child(2) {
+  background: #ddffdd;
+  color: #090;
+}
+.card:nth-child(2) h2 {
+  font-size: 2rem;
+}
+.card:nth-child(2) p {
+  font-size: 1.1rem;
+}
+
+
+.card:nth-child(3) {
+  background: #ddddff;
+  color: #009;
+}
+.card:nth-child(3) h2 {
+  font-size: 1.6rem;
+}
+.card:nth-child(3) p {
+  font-size: 0.95rem;
+}
+
+
+.card:nth-child(4) {
+  background: #ffffdd;
+  color: #990;
+}
+.card:nth-child(4) h2 {
+  font-size: 1.7rem;
+}
+.card:nth-child(4) p {
+  font-size: 1rem;
+}
